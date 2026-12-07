@@ -1,0 +1,128 @@
+kernel/arch/arm64/geniezone/gzvm.ko:
+kernel/kernel/kheaders.ko:
+kernel/mm/zsmalloc.ko:
+kernel/lib/crypto/libarc4.ko:
+kernel/drivers/irqchip/irq-qcom-mpm.ko:
+kernel/drivers/pinctrl/qcom/pinctrl-msm.ko: kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/pinctrl/qcom/pinctrl-spmi-gpio.ko:
+kernel/drivers/pinctrl/qcom/pinctrl-spmi-mpp.ko:
+kernel/drivers/clk/qcom/clk-qcom.ko:
+kernel/drivers/clk/qcom/clk-rpmh.ko: kernel/drivers/soc/qcom/qcom_rpmh.ko kernel/drivers/soc/qcom/cmd-db.ko
+kernel/drivers/clk/qcom/clk-spmi-pmic-div.ko:
+kernel/drivers/dma/qcom/bam_dma.ko:
+kernel/drivers/soc/qcom/cmd-db.ko:
+kernel/drivers/soc/qcom/mdt_loader.ko: kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/soc/qcom/pdr_interface.ko: kernel/drivers/soc/qcom/qmi_helpers.ko
+kernel/drivers/soc/qcom/qmi_helpers.ko:
+kernel/drivers/soc/qcom/qcom_rpmh.ko: kernel/drivers/soc/qcom/cmd-db.ko
+kernel/drivers/soc/qcom/smem.ko:
+kernel/drivers/soc/qcom/smp2p.ko: kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/soc/qcom/smsm.ko: kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/soc/qcom/socinfo.ko: kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/soc/qcom/qcom_stats.ko: kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/soc/qcom/rpmhpd.ko: kernel/drivers/soc/qcom/qcom_rpmh.ko kernel/drivers/soc/qcom/cmd-db.ko
+kernel/drivers/iommu/arm/arm-smmu/arm_smmu.ko: kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/block/zram/zram.ko: kernel/mm/zsmalloc.ko
+kernel/drivers/mfd/qcom-spmi-pmic.ko:
+kernel/drivers/scsi/sg.ko:
+kernel/drivers/spi/spidev.ko:
+kernel/drivers/spmi/spmi-pmic-arb.ko:
+kernel/drivers/net/mii.ko:
+kernel/drivers/net/can/dev/can-dev.ko:
+kernel/drivers/net/can/vcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/can/slcan/slcan.ko: kernel/drivers/net/can/dev/can-dev.ko
+kernel/drivers/net/ppp/ppp_generic.ko: kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/bsd_comp.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/ppp_deflate.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/ppp_mppe.ko: kernel/lib/crypto/libarc4.ko kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/pppox.ko: kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/ppp/pptp.ko: kernel/drivers/net/ppp/pppox.ko kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/drivers/net/slip/slhc.ko:
+kernel/drivers/net/wwan/wwan.ko:
+kernel/drivers/net/usb/rtl8150.ko:
+kernel/drivers/net/usb/r8152.ko: kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/asix.ko: kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/ax88179_178a.ko: kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/cdc_ether.ko: kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/cdc_eem.ko: kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/usbnet.ko: kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/cdc_ncm.ko: kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/aqc111.ko: kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/net/usb/r8153_ecm.ko: kernel/drivers/net/usb/r8152.ko kernel/drivers/net/usb/cdc_ether.ko kernel/drivers/net/usb/usbnet.ko kernel/drivers/net/mii.ko
+kernel/drivers/usb/phy/phy-generic.ko:
+kernel/drivers/usb/misc/ehset.ko:
+kernel/drivers/usb/class/cdc-acm.ko:
+kernel/drivers/usb/serial/usbserial.ko:
+kernel/drivers/usb/serial/ftdi_sio.ko: kernel/drivers/usb/serial/usbserial.ko
+kernel/drivers/input/touchscreen/usbtouchscreen.ko:
+kernel/drivers/input/misc/pm8941-pwrkey.ko:
+kernel/drivers/rtc/rtc-pm8xxx.ko:
+kernel/drivers/power/reset/qcom-pon.ko: kernel/drivers/power/reset/reboot-mode.ko
+kernel/drivers/power/reset/reboot-mode.ko:
+kernel/drivers/thermal/qcom/qcom-spmi-adc-tm5.ko: kernel/drivers/iio/adc/qcom-vadc-common.ko
+kernel/drivers/thermal/qcom/qcom-spmi-temp-alarm.ko:
+kernel/drivers/cpufreq/qcom-cpufreq-hw.ko:
+kernel/drivers/mmc/host/sdhci-msm.ko: kernel/drivers/mmc/host/cqhci.ko kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/mmc/host/cqhci.ko:
+kernel/drivers/ufs/host/ufs_qcom.ko: kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/firmware/qcom-scm.ko:
+kernel/drivers/mailbox/qcom-ipcc.ko:
+kernel/drivers/hwspinlock/qcom_hwspinlock.ko:
+kernel/drivers/remoteproc/qcom_pil_info.ko:
+kernel/drivers/remoteproc/qcom_common.ko: kernel/drivers/rpmsg/qcom_glink_smem.ko kernel/drivers/rpmsg/qcom_glink.ko kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/remoteproc/qcom_q6v5.ko: kernel/drivers/remoteproc/qcom_sysmon.ko kernel/drivers/soc/qcom/qmi_helpers.ko kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/remoteproc/qcom_q6v5_pas.ko: kernel/drivers/remoteproc/qcom_pil_info.ko kernel/drivers/soc/qcom/mdt_loader.ko kernel/drivers/remoteproc/qcom_common.ko kernel/drivers/rpmsg/qcom_glink_smem.ko kernel/drivers/rpmsg/qcom_glink.ko kernel/drivers/remoteproc/qcom_q6v5.ko kernel/drivers/remoteproc/qcom_sysmon.ko kernel/drivers/soc/qcom/qmi_helpers.ko kernel/drivers/soc/qcom/smem.ko kernel/drivers/firmware/qcom-scm.ko
+kernel/drivers/remoteproc/qcom_sysmon.ko: kernel/drivers/soc/qcom/qmi_helpers.ko
+kernel/drivers/rpmsg/qcom_glink.ko:
+kernel/drivers/rpmsg/qcom_glink_rpm.ko: kernel/drivers/rpmsg/qcom_glink.ko
+kernel/drivers/rpmsg/qcom_glink_smem.ko: kernel/drivers/rpmsg/qcom_glink.ko kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/iio/adc/qcom-spmi-adc5.ko: kernel/drivers/iio/adc/qcom-vadc-common.ko
+kernel/drivers/iio/adc/qcom-vadc-common.ko:
+kernel/drivers/nvmem/nvmem_qfprom.ko:
+kernel/drivers/nvmem/nvmem_qcom-spmi-sdam.ko:
+kernel/drivers/slimbus/slimbus.ko:
+kernel/drivers/slimbus/slim-qcom-ngd-ctrl.ko: kernel/drivers/soc/qcom/pdr_interface.ko kernel/drivers/slimbus/slimbus.ko kernel/drivers/remoteproc/qcom_common.ko kernel/drivers/rpmsg/qcom_glink_smem.ko kernel/drivers/rpmsg/qcom_glink.ko kernel/drivers/soc/qcom/qmi_helpers.ko kernel/drivers/soc/qcom/smem.ko
+kernel/drivers/bluetooth/hci_uart.ko: kernel/drivers/bluetooth/btqca.ko kernel/drivers/bluetooth/btbcm.ko kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/drivers/bluetooth/btsdio.ko: kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/drivers/bluetooth/btbcm.ko: kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/drivers/bluetooth/btqca.ko: kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/drivers/hwtracing/coresight/coresight.ko:
+kernel/drivers/hwtracing/coresight/coresight-tmc.ko: kernel/drivers/hwtracing/coresight/coresight.ko
+kernel/drivers/hwtracing/coresight/coresight-funnel.ko: kernel/drivers/hwtracing/coresight/coresight.ko
+kernel/drivers/hwtracing/coresight/coresight-replicator.ko: kernel/drivers/hwtracing/coresight/coresight.ko
+kernel/drivers/hwtracing/coresight/coresight-stm.ko: kernel/drivers/hwtracing/stm/stm_core.ko kernel/drivers/hwtracing/coresight/coresight.ko
+kernel/drivers/hwtracing/coresight/coresight-cti.ko: kernel/drivers/hwtracing/coresight/coresight.ko
+kernel/drivers/hwtracing/stm/stm_core.ko:
+kernel/drivers/hwtracing/stm/stm_console.ko: kernel/drivers/hwtracing/stm/stm_core.ko
+kernel/drivers/hwtracing/stm/stm_heartbeat.ko: kernel/drivers/hwtracing/stm/stm_core.ko
+kernel/drivers/hwtracing/stm/stm_ftrace.ko: kernel/drivers/hwtracing/stm/stm_core.ko
+kernel/net/8021q/8021q.ko:
+kernel/net/wireless/cfg80211.ko: kernel/net/rfkill/rfkill.ko
+kernel/net/can/can.ko:
+kernel/net/can/can-raw.ko: kernel/net/can/can.ko
+kernel/net/can/can-bcm.ko: kernel/net/can/can.ko
+kernel/net/can/can-gw.ko: kernel/net/can/can.ko
+kernel/net/bluetooth/bluetooth.ko: kernel/net/rfkill/rfkill.ko
+kernel/net/bluetooth/rfcomm/rfcomm.ko: kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/net/bluetooth/hidp/hidp.ko: kernel/net/bluetooth/bluetooth.ko kernel/net/rfkill/rfkill.ko
+kernel/net/l2tp/l2tp_core.ko:
+kernel/net/l2tp/l2tp_ppp.ko: kernel/net/l2tp/l2tp_core.ko kernel/drivers/net/ppp/pppox.ko kernel/drivers/net/ppp/ppp_generic.ko kernel/drivers/net/slip/slhc.ko
+kernel/net/mac80211/mac80211.ko: kernel/net/wireless/cfg80211.ko kernel/net/rfkill/rfkill.ko kernel/lib/crypto/libarc4.ko
+kernel/net/tipc/tipc.ko:
+kernel/net/tipc/diag.ko: kernel/net/tipc/tipc.ko
+kernel/net/rfkill/rfkill.ko:
+kernel/net/6lowpan/6lowpan.ko:
+kernel/net/6lowpan/nhc_dest.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_fragment.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_hop.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_ipv6.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_mobility.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_routing.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/6lowpan/nhc_udp.ko: kernel/net/6lowpan/6lowpan.ko
+kernel/net/ieee802154/6lowpan/ieee802154_6lowpan.ko: kernel/net/ieee802154/ieee802154.ko kernel/net/6lowpan/6lowpan.ko
+kernel/net/ieee802154/ieee802154.ko:
+kernel/net/ieee802154/ieee802154_socket.ko: kernel/net/ieee802154/ieee802154.ko
+kernel/net/mac802154/mac802154.ko: kernel/net/ieee802154/ieee802154.ko
+kernel/net/nfc/nfc.ko: kernel/net/rfkill/rfkill.ko
+kernel/net/qrtr/qrtr.ko:
+kernel/net/qrtr/qrtr-smd.ko: kernel/net/qrtr/qrtr.ko
