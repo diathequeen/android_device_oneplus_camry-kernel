@@ -5,8 +5,8 @@
  */
 
 
-#ifndef _UAPI_MSM_RMNET_H_
-#define _UAPI_MSM_RMNET_H_
+#ifndef _MSM_RMNET_H_
+#define _MSM_RMNET_H_
 
 #include <linux/types.h>
 
@@ -362,4 +362,4 @@ struct qmi_qos_hdr8_s {
 	__u8                reserved[2];
 } __attribute((__packed__));
 
-#endif /* _UAPI_MSM_RMNET_H_ */
+#endif /* _MSM_RMNET_H_ */

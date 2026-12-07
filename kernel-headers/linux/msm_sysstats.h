@@ -3,8 +3,8 @@
  * Copyright (c) 2021, The Linux Foundation. All rights reserved.
  * Copyright (c) 2022 Qualcomm Innovation Center, Inc. All rights reserved.
  */
-#ifndef _UAPI_MSM_SYSSTATS_H_
-#define _UAPI_MSM_SYSSTATS_H_
+#ifndef _MSM_SYSSTATS_H_
+#define _MSM_SYSSTATS_H_
 
 #include <linux/types.h>
 
@@ -99,4 +99,4 @@ struct sysstats_pid {
 	__u64 pid;
 };
 
-#endif /* _UAPI_MSM_SYSSTATS_H_ */
+#endif /* _MSM_SYSSTATS_H_ */

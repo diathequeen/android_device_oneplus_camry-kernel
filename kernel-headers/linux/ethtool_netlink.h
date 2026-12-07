@@ -6,8 +6,8 @@
  * doucumentation of the interface.
  */
 
-#ifndef _UAPI_LINUX_ETHTOOL_NETLINK_H_
-#define _UAPI_LINUX_ETHTOOL_NETLINK_H_
+#ifndef _LINUX_ETHTOOL_NETLINK_H_
+#define _LINUX_ETHTOOL_NETLINK_H_
 
 #include <linux/ethtool.h>
 
@@ -885,4 +885,4 @@ enum {
 
 #define ETHTOOL_MCGRP_MONITOR_NAME "monitor"
 
-#endif /* _UAPI_LINUX_ETHTOOL_NETLINK_H_ */
+#endif /* _LINUX_ETHTOOL_NETLINK_H_ */

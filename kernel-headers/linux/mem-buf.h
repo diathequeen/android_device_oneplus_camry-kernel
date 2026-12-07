@@ -4,8 +4,8 @@
  * Copyright (c) 2022-2023 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_MEM_BUF_H
-#define _UAPI_LINUX_MEM_BUF_H
+#ifndef _LINUX_MEM_BUF_H
+#define _LINUX_MEM_BUF_H
 
 #include <linux/ioctl.h>
 #include <linux/types.h>
@@ -249,4 +249,4 @@ struct mem_buf_get_memparcel_hdl_ioctl_arg {
 #define MEM_BUF_IOC_GET_MEMPARCEL_HDL	_IOWR(MEM_BUF_IOC_MAGIC, 5,\
 					      struct mem_buf_get_memparcel_hdl_ioctl_arg)
 
-#endif /* _UAPI_LINUX_MEM_BUF_H */
+#endif /* _LINUX_MEM_BUF_H */

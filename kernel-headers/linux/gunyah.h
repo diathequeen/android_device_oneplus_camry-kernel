@@ -3,8 +3,8 @@
  * Copyright (c) 2022-2023 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_GUNYAH_H
-#define _UAPI_LINUX_GUNYAH_H
+#ifndef _LINUX_GUNYAH_H
+#define _LINUX_GUNYAH_H
 
 /*
  * Userspace interface for /dev/gunyah - gunyah based virtual machine

@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
-#ifndef _UAPI_SPI_H
-#define _UAPI_SPI_H
+#ifndef _SPI_H
+#define _SPI_H
 
 #include <linux/const.h>
 
@@ -39,4 +39,4 @@
  */
 #define SPI_MODE_USER_MASK	(_BITUL(17) - 1)
 
-#endif /* _UAPI_SPI_H */
+#endif /* _SPI_H */

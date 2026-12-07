@@ -4,8 +4,8 @@
  * Copyright (c) 2022-2023 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
-#ifndef _UAPI_MSM_HGSL_H
-#define _UAPI_MSM_HGSL_H
+#ifndef _MSM_HGSL_H
+#define _MSM_HGSL_H
 
 #include <linux/types.h>
 #include <linux/ioctl.h>
@@ -550,4 +550,4 @@ struct hgsl_timeline_wait {
 #define HGSL_IOCTL_TIMELINE_WAIT \
 				HGSL_IOW(0x1C, struct hgsl_timeline_wait)
 
-#endif /* _UAPI_MSM_HGSL_H */
+#endif /* _MSM_HGSL_H */

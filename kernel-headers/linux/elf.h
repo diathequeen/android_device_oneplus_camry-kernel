@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
-#ifndef _UAPI_LINUX_ELF_H
-#define _UAPI_LINUX_ELF_H
+#ifndef _LINUX_ELF_H
+#define _LINUX_ELF_H
 
 #include <linux/types.h>
 #include <linux/elf-em.h>
@@ -468,4 +468,4 @@ typedef struct elf64_note {
 /* Bits for GNU_PROPERTY_AARCH64_FEATURE_1_BTI */
 #define GNU_PROPERTY_AARCH64_FEATURE_1_BTI	(1U << 0)
 
-#endif /* _UAPI_LINUX_ELF_H */
+#endif /* _LINUX_ELF_H */

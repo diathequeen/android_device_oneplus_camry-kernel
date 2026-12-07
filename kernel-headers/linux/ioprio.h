@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
-#ifndef _UAPI_LINUX_IOPRIO_H
-#define _UAPI_LINUX_IOPRIO_H
+#ifndef _LINUX_IOPRIO_H
+#define _LINUX_IOPRIO_H
 
 /*
  * Gives us 8 prio classes with 13-bits of data for each class
@@ -49,4 +49,4 @@ enum {
 #define IOPRIO_NORM	4
 #define IOPRIO_BE_NORM	IOPRIO_NORM
 
-#endif /* _UAPI_LINUX_IOPRIO_H */
+#endif /* _LINUX_IOPRIO_H */

@@ -237,7 +237,7 @@ struct vmmdev_hgcm_function_parameter32 {
 			__u32 offset;
 		} page_list;
 	} u;
-} __packed;
+} __attribute__((packed));
 VMMDEV_ASSERT_SIZE(vmmdev_hgcm_function_parameter32, 4 + 8);
 
 /** HGCM function parameter, 64-bit client. */
@@ -252,15 +252,15 @@ struct vmmdev_hgcm_function_parameter64 {
 				__u64 phys_addr;
 				__u64 linear_addr;
 			} u;
-		} __packed pointer;
+		} __attribute__((packed)) pointer;
 		struct {
 			/** Size of the buffer described by the page list. */
 			__u32 size;
 			/** Relative to the request header. */
 			__u32 offset;
 		} page_list;
-	} __packed u;
-} __packed;
+	} __attribute__((packed)) u;
+} __attribute__((packed));
 VMMDEV_ASSERT_SIZE(vmmdev_hgcm_function_parameter64, 4 + 12);
 
 #if __BITS_PER_LONG == 64

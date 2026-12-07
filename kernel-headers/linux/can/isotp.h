@@ -41,8 +41,8 @@
  * DAMAGE.
  */
 
-#ifndef _UAPI_CAN_ISOTP_H
-#define _UAPI_CAN_ISOTP_H
+#ifndef _CAN_ISOTP_H
+#define _CAN_ISOTP_H
 
 #include <linux/types.h>
 #include <linux/can.h>

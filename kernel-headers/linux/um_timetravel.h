@@ -13,8 +13,8 @@
  *
  * Copyright (C) 2019 Intel Corporation
  */
-#ifndef _UAPI_LINUX_UM_TIMETRAVEL_H
-#define _UAPI_LINUX_UM_TIMETRAVEL_H
+#ifndef _LINUX_UM_TIMETRAVEL_H
+#define _LINUX_UM_TIMETRAVEL_H
 #include <linux/types.h>
 
 /**
@@ -125,4 +125,4 @@ enum um_timetravel_ops {
 	UM_TIMETRAVEL_GET_TOD		= 8,
 };
 
-#endif /* _UAPI_LINUX_UM_TIMETRAVEL_H */
+#endif /* _LINUX_UM_TIMETRAVEL_H */

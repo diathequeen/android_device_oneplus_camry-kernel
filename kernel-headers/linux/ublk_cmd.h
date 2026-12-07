@@ -97,7 +97,7 @@ struct ublksrv_ctrl_cmd {
 	__u16	len;
 	__u64	addr;
 
-	/* inline data */
+	/* __inline__ data */
 	__u64	data[2];
 };
 
@@ -158,12 +158,12 @@ struct ublksrv_io_desc {
 	__u64		addr;
 };
 
-static inline __u8 ublksrv_get_op(const struct ublksrv_io_desc *iod)
+static __inline__ __u8 ublksrv_get_op(const struct ublksrv_io_desc *iod)
 {
 	return iod->op_flags & 0xff;
 }
 
-static inline __u32 ublksrv_get_flags(const struct ublksrv_io_desc *iod)
+static __inline__ __u32 ublksrv_get_flags(const struct ublksrv_io_desc *iod)
 {
 	return iod->op_flags >> 8;
 }

@@ -8,8 +8,8 @@
  * by the Free Software Foundation, incorporated herein by reference.
  */
 
-#ifndef _UAPI__LINUX_MDIO_H__
-#define _UAPI__LINUX_MDIO_H__
+#ifndef __LINUX_MDIO_H__
+#define __LINUX_MDIO_H__
 
 #include <linux/types.h>
 #include <linux/mii.h>
@@ -405,7 +405,7 @@
 #define MDIO_PHY_ID_C45_MASK						\
 	(MDIO_PHY_ID_C45 | MDIO_PHY_ID_PRTAD | MDIO_PHY_ID_DEVAD)
 
-static inline __u16 mdio_phy_id_c45(int prtad, int devad)
+static __inline__ __u16 mdio_phy_id_c45(int prtad, int devad)
 {
 	return MDIO_PHY_ID_C45 | (prtad << 5) | devad;
 }
@@ -436,4 +436,4 @@ static inline __u16 mdio_phy_id_c45(int prtad, int devad)
 #define MDIO_USXGMII_5000FULL		0x1a00	/* 5000Mbps full-duplex */
 #define MDIO_USXGMII_LINK		0x8000	/* PHY link with copper-side partner */
 
-#endif /* _UAPI__LINUX_MDIO_H__ */
+#endif /* __LINUX_MDIO_H__ */

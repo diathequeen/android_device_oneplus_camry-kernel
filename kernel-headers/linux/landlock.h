@@ -6,8 +6,8 @@
  * Copyright © 2018-2020 ANSSI
  */
 
-#ifndef _UAPI_LINUX_LANDLOCK_H
-#define _UAPI_LINUX_LANDLOCK_H
+#ifndef _LINUX_LANDLOCK_H
+#define _LINUX_LANDLOCK_H
 
 #include <linux/types.h>
 
@@ -164,4 +164,4 @@ struct landlock_path_beneath_attr {
 #define LANDLOCK_ACCESS_FS_REFER			(1ULL << 13)
 /* clang-format on */
 
-#endif /* _UAPI_LINUX_LANDLOCK_H */
+#endif /* _LINUX_LANDLOCK_H */

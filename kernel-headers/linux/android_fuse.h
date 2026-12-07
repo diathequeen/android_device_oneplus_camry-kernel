@@ -4,11 +4,7 @@
 #ifndef _LINUX_ANDROID_FUSE_H
 #define _LINUX_ANDROID_FUSE_H
 
-#ifdef __KERNEL__
-#include <linux/types.h>
-#else
 #include <stdint.h>
-#endif
 
 #define FUSE_ACTION_KEEP	0
 #define FUSE_ACTION_REMOVE	1

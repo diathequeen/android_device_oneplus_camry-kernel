@@ -3,8 +3,8 @@
  * Copyright (c) 2022 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_QTI_VIRTIO_MEM_H
-#define _UAPI_LINUX_QTI_VIRTIO_MEM_H
+#ifndef _LINUX_QTI_VIRTIO_MEM_H
+#define _LINUX_QTI_VIRTIO_MEM_H
 
 #include <linux/ioctl.h>
 #include <linux/types.h>
@@ -25,4 +25,4 @@ struct qti_virtio_mem_ioc_hint_create_arg {
 		struct qti_virtio_mem_ioc_hint_create_arg)
 
 
-#endif /* _UAPI_LINUX_QTI_VIRTIO_MEM_H */
+#endif /* _LINUX_QTI_VIRTIO_MEM_H */

@@ -3,8 +3,8 @@
  * Userspace ABI for Counter character devices
  * Copyright (C) 2020 William Breathitt Gray
  */
-#ifndef _UAPI_COUNTER_H_
-#define _UAPI_COUNTER_H_
+#ifndef _COUNTER_H_
+#define _COUNTER_H_
 
 #include <linux/ioctl.h>
 #include <linux/types.h>
@@ -161,4 +161,4 @@ enum counter_signal_polarity {
 	COUNTER_SIGNAL_POLARITY_NEGATIVE,
 };
 
-#endif /* _UAPI_COUNTER_H_ */
+#endif /* _COUNTER_H_ */

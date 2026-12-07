@@ -4,8 +4,8 @@
  * Copyright (c) 2020 Mellanox Technologies Ltd. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_VDPA_H_
-#define _UAPI_LINUX_VDPA_H_
+#ifndef _LINUX_VDPA_H_
+#define _LINUX_VDPA_H_
 
 #define VDPA_GENL_NAME "vdpa"
 #define VDPA_GENL_VERSION 0x1

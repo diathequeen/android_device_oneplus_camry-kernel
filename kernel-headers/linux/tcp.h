@@ -15,8 +15,8 @@
  *		as published by the Free Software Foundation; either version
  *		2 of the License, or (at your option) any later version.
  */
-#ifndef _UAPI_LINUX_TCP_H
-#define _UAPI_LINUX_TCP_H
+#ifndef _LINUX_TCP_H
+#define _LINUX_TCP_H
 
 #include <linux/types.h>
 #include <asm/byteorder.h>
@@ -359,4 +359,4 @@ struct tcp_zerocopy_receive {
 	__u32 msg_flags;
 	__u32 reserved; /* set to 0 for now */
 };
-#endif /* _UAPI_LINUX_TCP_H */
+#endif /* _LINUX_TCP_H */

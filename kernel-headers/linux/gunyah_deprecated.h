@@ -3,8 +3,8 @@
  * Copyright (c) 2022 Qualcomm Innovation Center, Inc. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_GUNYAH
-#define _UAPI_LINUX_GUNYAH
+#ifndef _LINUX_GUNYAH
+#define _LINUX_GUNYAH
 
 /*
  * Userspace interface for /dev/gunyah - gunyah based virtual machine
@@ -335,4 +335,4 @@ struct virtio_irqfd {
 	__u32 reserved;
 };
 
-#endif /* _UAPI_LINUX_GUNYAH */
+#endif /* _LINUX_GUNYAH */

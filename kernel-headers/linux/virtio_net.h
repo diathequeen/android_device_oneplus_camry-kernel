@@ -1,5 +1,5 @@
-#ifndef _UAPI_LINUX_VIRTIO_NET_H
-#define _UAPI_LINUX_VIRTIO_NET_H
+#ifndef _LINUX_VIRTIO_NET_H
+#define _LINUX_VIRTIO_NET_H
 /* This header is BSD licensed so anyone can use the definitions to implement
  * compatible drivers/servers.
  *
@@ -387,4 +387,4 @@ struct virtio_net_ctrl_coal_rx {
 
 #define VIRTIO_NET_CTRL_NOTF_COAL_RX_SET		1
 
-#endif /* _UAPI_LINUX_VIRTIO_NET_H */
+#endif /* _LINUX_VIRTIO_NET_H */

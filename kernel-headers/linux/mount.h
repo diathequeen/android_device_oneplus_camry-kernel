@@ -1,5 +1,5 @@
-#ifndef _UAPI_LINUX_MOUNT_H
-#define _UAPI_LINUX_MOUNT_H
+#ifndef _LINUX_MOUNT_H
+#define _LINUX_MOUNT_H
 
 #include <linux/types.h>
 
@@ -136,4 +136,4 @@ struct mount_attr {
 /* List of all mount_attr versions. */
 #define MOUNT_ATTR_SIZE_VER0	32 /* sizeof first published struct */
 
-#endif /* _UAPI_LINUX_MOUNT_H */
+#endif /* _LINUX_MOUNT_H */

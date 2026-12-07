@@ -10,7 +10,7 @@
 
 #include <linux/const.h>
 #include <linux/types.h>
-#include <linux/compiler.h>
+
 #include <linux/ioctl.h>
 #include <asm/kvm.h>
 
@@ -452,9 +452,7 @@ struct kvm_run {
 			__u32 type;
 			__u32 ndata;
 			union {
-#ifndef __KERNEL__
 				__u64 flags;
-#endif
 				__u64 data[16];
 			};
 		} system_event;
@@ -616,7 +614,7 @@ struct kvm_dirty_log {
 	__u32 slot;
 	__u32 padding1;
 	union {
-		void __user *dirty_bitmap; /* one bit per page */
+		void *dirty_bitmap; /* one bit per page */
 		__u64 padding2;
 	};
 };
@@ -627,7 +625,7 @@ struct kvm_clear_dirty_log {
 	__u32 num_pages;
 	__u64 first_page;
 	union {
-		void __user *dirty_bitmap; /* one bit per page */
+		void *dirty_bitmap; /* one bit per page */
 		__u64 padding2;
 	};
 };

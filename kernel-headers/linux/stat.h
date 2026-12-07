@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */
-#ifndef _UAPI_LINUX_STAT_H
-#define _UAPI_LINUX_STAT_H
+#ifndef _LINUX_STAT_H
+#define _LINUX_STAT_H
 
 #include <linux/types.h>
 
@@ -157,14 +157,12 @@ struct statx {
 
 #define STATX__RESERVED		0x80000000U	/* Reserved for future struct statx expansion */
 
-#ifndef __KERNEL__
 /*
  * This is deprecated, and shall remain the same value in the future.  To avoid
  * confusion please use the equivalent (STATX_BASIC_STATS | STATX_BTIME)
  * instead.
  */
 #define STATX_ALL		0x00000fffU
-#endif
 
 /*
  * Attributes to be found in stx_attributes and masked in stx_attributes_mask.
@@ -191,4 +189,4 @@ struct statx {
 #define STATX_ATTR_DAX			0x00200000 /* File is currently in DAX state */
 
 
-#endif /* _UAPI_LINUX_STAT_H */
+#endif /* _LINUX_STAT_H */

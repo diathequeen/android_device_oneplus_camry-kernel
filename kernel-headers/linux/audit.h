@@ -22,8 +22,8 @@
  *
  */
 
-#ifndef _UAPI_LINUX_AUDIT_H_
-#define _UAPI_LINUX_AUDIT_H_
+#ifndef _LINUX_AUDIT_H_
+#define _LINUX_AUDIT_H_
 
 #include <linux/types.h>
 #include <linux/elf-em.h>
@@ -519,4 +519,4 @@ struct audit_rule_data {
 	char		buf[];	/* string fields buffer */
 };
 
-#endif /* _UAPI_LINUX_AUDIT_H_ */
+#endif /* _LINUX_AUDIT_H_ */

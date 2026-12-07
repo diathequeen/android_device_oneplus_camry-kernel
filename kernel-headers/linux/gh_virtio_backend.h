@@ -3,8 +3,8 @@
  * Copyright (c) 2020-2021, The Linux Foundation. All rights reserved.
  */
 
-#ifndef _UAPI_LINUX_VIRTIO_BACKEND_H
-#define _UAPI_LINUX_VIRTIO_BACKEND_H
+#ifndef _LINUX_VIRTIO_BACKEND_H
+#define _LINUX_VIRTIO_BACKEND_H
 
 #include <linux/virtio_types.h>
 
@@ -114,4 +114,4 @@ struct virtio_irqfd {
 	__u32 reserved;
 };
 
-#endif /* _UAPI_LINUX_VIRTIO_BACKEND_H */
+#endif /* _LINUX_VIRTIO_BACKEND_H */

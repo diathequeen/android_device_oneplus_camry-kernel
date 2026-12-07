@@ -3,11 +3,7 @@
 #ifndef _USR_IDXD_H_
 #define _USR_IDXD_H_
 
-#ifdef __KERNEL__
-#include <linux/types.h>
-#else
 #include <stdint.h>
-#endif
 
 /* Driver command error status */
 enum idxd_scmd_stat {
@@ -276,10 +272,10 @@ struct dsa_raw_desc {
 
 /*
  * The status field will be modified by hardware, therefore it should be
- * volatile and prevent the compiler from optimize the read.
+ * __volatile__ and prevent the compiler from optimize the read.
  */
 struct dsa_completion_record {
-	volatile uint8_t	status;
+	__volatile__ uint8_t	status;
 	union {
 		uint8_t		result;
 		uint8_t		dif_status;
@@ -331,7 +327,7 @@ struct dsa_raw_completion_record {
 } __attribute__((packed));
 
 struct iax_completion_record {
-	volatile uint8_t        status;
+	__volatile__ uint8_t        status;
 	uint8_t                 error_code;
 	uint16_t                rsvd;
 	uint32_t                bytes_completed;

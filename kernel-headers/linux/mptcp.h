@@ -1,11 +1,9 @@
 /* SPDX-License-Identifier: GPL-2.0+ WITH Linux-syscall-note */
-#ifndef _UAPI_MPTCP_H
-#define _UAPI_MPTCP_H
+#ifndef _MPTCP_H
+#define _MPTCP_H
 
-#ifndef __KERNEL__
 #include <netinet/in.h>		/* for sockaddr_in and sockaddr_in6	*/
 #include <sys/socket.h>		/* for struct sockaddr			*/
-#endif
 
 #include <linux/const.h>
 #include <linux/types.h>
@@ -240,4 +238,4 @@ struct mptcp_subflow_addrs {
 #define MPTCP_TCPINFO		2
 #define MPTCP_SUBFLOW_ADDRS	3
 
-#endif /* _UAPI_MPTCP_H */
+#endif /* _MPTCP_H */

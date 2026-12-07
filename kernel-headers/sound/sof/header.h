@@ -24,7 +24,7 @@ struct sof_abi_hdr {
 	__u32 abi;		/**< SOF ABI version */
 	__u32 reserved[4];	/**< reserved for future use */
 	__u32 data[];		/**< Component data - opaque to core */
-}  __packed;
+}  __attribute__((packed));
 
 #define SOF_MANIFEST_DATA_TYPE_NHLT 1
 

@@ -88,7 +88,7 @@ struct sev_user_data_status {
 	__u32 flags;				/* Out */
 	__u8 build;				/* Out */
 	__u32 guest_count;			/* Out */
-} __packed;
+} __attribute__((packed));
 
 #define SEV_STATUS_FLAGS_CONFIG_ES	0x0100
 
@@ -101,7 +101,7 @@ struct sev_user_data_status {
 struct sev_user_data_pek_csr {
 	__u64 address;				/* In */
 	__u32 length;				/* In/Out */
-} __packed;
+} __attribute__((packed));
 
 /**
  * struct sev_user_data_cert_import - PEK_CERT_IMPORT command parameters
@@ -116,7 +116,7 @@ struct sev_user_data_pek_cert_import {
 	__u32 pek_cert_len;			/* In */
 	__u64 oca_cert_address;			/* In */
 	__u32 oca_cert_len;			/* In */
-} __packed;
+} __attribute__((packed));
 
 /**
  * struct sev_user_data_pdh_cert_export - PDH_CERT_EXPORT command parameters
@@ -131,7 +131,7 @@ struct sev_user_data_pdh_cert_export {
 	__u32 pdh_cert_len;			/* In/Out */
 	__u64 cert_chain_address;		/* In */
 	__u32 cert_chain_len;			/* In/Out */
-} __packed;
+} __attribute__((packed));
 
 /**
  * struct sev_user_data_get_id - GET_ID command parameters (deprecated)
@@ -142,7 +142,7 @@ struct sev_user_data_pdh_cert_export {
 struct sev_user_data_get_id {
 	__u8 socket1[64];			/* Out */
 	__u8 socket2[64];			/* Out */
-} __packed;
+} __attribute__((packed));
 
 /**
  * struct sev_user_data_get_id2 - GET_ID command parameters
@@ -152,7 +152,7 @@ struct sev_user_data_get_id {
 struct sev_user_data_get_id2 {
 	__u64 address;				/* In */
 	__u32 length;				/* In/Out */
-} __packed;
+} __attribute__((packed));
 
 /**
  * struct sev_issue_cmd - SEV ioctl parameters
@@ -165,7 +165,7 @@ struct sev_issue_cmd {
 	__u32 cmd;				/* In */
 	__u64 data;				/* In */
 	__u32 error;				/* Out */
-} __packed;
+} __attribute__((packed));
 
 #define SEV_IOC_TYPE		'S'
 #define SEV_ISSUE_CMD	_IOWR(SEV_IOC_TYPE, 0x0, struct sev_issue_cmd)

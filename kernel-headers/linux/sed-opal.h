@@ -7,8 +7,8 @@
  *    Scott  Bauer      <scott.bauer@intel.com>
  */
 
-#ifndef _UAPI_SED_OPAL_H
-#define _UAPI_SED_OPAL_H
+#ifndef _SED_OPAL_H
+#define _SED_OPAL_H
 
 #include <linux/types.h>
 
@@ -162,4 +162,4 @@ struct opal_status {
 #define IOC_OPAL_GENERIC_TABLE_RW   _IOW('p', 235, struct opal_read_write_table)
 #define IOC_OPAL_GET_STATUS         _IOR('p', 236, struct opal_status)
 
-#endif /* _UAPI_SED_OPAL_H */
+#endif /* _SED_OPAL_H */

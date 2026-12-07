@@ -3,8 +3,8 @@
  * IOMMU user API definitions
  */
 
-#ifndef _UAPI_IOMMU_H
-#define _UAPI_IOMMU_H
+#ifndef _IOMMU_H
+#define _IOMMU_H
 
 #include <linux/types.h>
 
@@ -158,4 +158,4 @@ struct iommu_page_response {
 	__u32	code;
 };
 
-#endif /* _UAPI_IOMMU_H */
+#endif /* _IOMMU_H */

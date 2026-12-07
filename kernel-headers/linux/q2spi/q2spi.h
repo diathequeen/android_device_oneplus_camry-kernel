@@ -2,8 +2,8 @@
 /*
  * Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
  */
-#ifndef _UAPI_LINUX_Q2SPI_H
-#define _UAPI_LINUX_Q2SPI_H
+#ifndef _LINUX_Q2SPI_H
+#define _LINUX_Q2SPI_H
 #include <linux/types.h>
 #include "asm-generic/errno-base.h"
 /**
@@ -127,4 +127,4 @@ struct q2spi_client_request {
 	__u8 flow_id;
 	__u32 reserved[20];
 };
-#endif /* _UAPI_LINUX_Q2SPI_H */
+#endif /* _LINUX_Q2SPI_H */

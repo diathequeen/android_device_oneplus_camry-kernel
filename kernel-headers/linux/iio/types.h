@@ -8,8 +8,8 @@
  * the Free Software Foundation.
  */
 
-#ifndef _UAPI_IIO_TYPES_H_
-#define _UAPI_IIO_TYPES_H_
+#ifndef _IIO_TYPES_H_
+#define _IIO_TYPES_H_
 
 enum iio_chan_type {
 	IIO_VOLTAGE,
@@ -123,4 +123,4 @@ enum iio_event_direction {
 	IIO_EV_DIR_DOUBLETAP,
 };
 
-#endif /* _UAPI_IIO_TYPES_H_ */
+#endif /* _IIO_TYPES_H_ */

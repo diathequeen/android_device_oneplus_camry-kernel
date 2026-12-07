@@ -3,8 +3,8 @@
  * CXL IOCTLs for Memory Devices
  */
 
-#ifndef _UAPI_CXL_MEM_H_
-#define _UAPI_CXL_MEM_H_
+#ifndef _CXL_MEM_H_
+#define _CXL_MEM_H_
 
 #include <linux/types.h>
 
@@ -126,7 +126,7 @@ struct cxl_mem_query_commands {
 	__u32 n_commands;
 	__u32 rsvd;
 
-	struct cxl_command_info __user commands[]; /* out: supported commands */
+	struct cxl_command_info commands[]; /* out: supported commands */
 };
 
 /**
